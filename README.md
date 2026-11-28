@@ -1,28 +1,136 @@
-# WhatsApp Web Clone
+# WhatsApp Clone
 
-A locally runnable messaging app built with Next.js, TypeScript, Express, MongoDB, and Socket.IO.
+A full-stack real-time messaging application inspired by WhatsApp, built using modern web technologies. The project aims to provide a simple and user-friendly platform for communication.
 
-## Run locally
+## 🚀 Tech Stack
 
-Requirements: Node.js 18+, npm, and MongoDB (local or hosted).
+### Frontend
+- Next.js
+- React.js
+- JavaScript
+- HTML5
+- CSS3
 
-1. Copy `backend/.env.example` to `backend/.env` and set `MONGODB_URI` and a long random `JWT_SECRET`. Cloudinary values are required only for uploads.
-2. Copy `frontend/.env.local.example` to `frontend/.env.local` if you need to change the default API/socket URLs.
-3. In `backend/`, run `npm install`, then `npm run dev`.
-4. In `frontend/`, run `npm install`, then `npm run dev`.
-5. Open <http://localhost:3000>. Register at least two accounts in separate browser sessions to test real-time chat and groups.
+### Backend
+- Node.js
+- Express.js
+- MongoDB
 
-The API health check is available at <http://localhost:5000/api/health>.
+## ✨ Features
 
-## Included
+- User-friendly messaging interface
+- User registration and login
+- Real-time messaging (if implemented)
+- Chat management
+- Responsive design
+- MongoDB database integration
+- REST API integration
 
-- Registration/login with bcrypt password hashing and JWT-protected API/socket connections.
-- User directory and editable name, phone, and about profile; Cloudinary-backed profile photo and message attachments.
-- Persistent one-to-one and group conversations, message history, live messages, typing state, online/last-seen presence, delivery/read ticks, and conversation archiving.
-- Group creation/member management endpoints, message edit/delete endpoints, responsive chat layout, and a theme toggle.
+## 📁 Project Structure
 
-Uploads require Cloudinary credentials. The app does not include email delivery for password resets, voice/video calling, or a full WhatsApp feature set such as message reactions, forwarding, blocking, or per-chat mute/pin controls.
+```text
+WhatsApp-Clone/
+│
+├── frontend/
+│   ├── app/
+│   ├── public/
+│   └── package.json
+│
+├── backend/
+│   ├── config/
+│   ├── controllers/
+│   ├── models/
+│   ├── routes/
+│   ├── middleware/
+│   ├── server.js
+│   └── package.json
+│
+├── .gitignore
+└── README.md
+```
 
-## API
+*Update the folder structure above to match your actual project.*
 
-Routes are mounted under `/api`: `auth`, `users`, `conversations`, `messages`, `groups`, and `uploads`. Authenticated routes require `Authorization: Bearer <token>`. See the route files in `backend/routes/` for request shapes.
+## ⚙️ Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/sanket2407kadam/WhatsApp-Clone.git
+```
+
+### 2. Navigate to the Project
+
+```bash
+cd WhatsApp-Clone
+```
+
+### 3. Install Frontend Dependencies
+
+```bash
+cd frontend
+npm install
+```
+
+### 4. Install Backend Dependencies
+
+```bash
+cd ../backend
+npm install
+```
+
+### 5. Configure Environment Variables
+
+Create a `.env` file inside the backend folder.
+
+```env
+PORT=5000
+MONGODB_URI=your_mongodb_connection_string
+JWT_SECRET=your_jwt_secret
+```
+
+Add any other variables required by your application.
+
+### 6. Run the Backend
+
+```bash
+cd backend
+npm run dev
+```
+
+### 7. Run the Frontend
+
+Open another terminal:
+
+```bash
+cd frontend
+npm run dev
+```
+
+Open your browser:
+
+```text
+http://localhost:3000
+```
+
+## 🔐 Security
+
+- Keep environment variables private.
+- Never upload `.env` files.
+- Do not expose database credentials or secret keys.
+- Use `.gitignore` to exclude sensitive files.
+
+## 🎯 Project Objective
+
+The objective of this project is to develop a full-stack messaging application while learning frontend development, backend API development, database integration, and real-time communication.
+
+## 👨‍💻 Author
+
+**Sanket Kadam**
+
+- GitHub: [@sanket2407kadam](https://github.com/sanket2407kadam)
+- LinkedIn: [Sanket Kadam](https://www.linkedin.com/in/sanket-kadam2004)
+
+---
+
+⭐ If you like this project, consider giving it a star!
